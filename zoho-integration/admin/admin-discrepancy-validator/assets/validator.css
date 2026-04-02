@@ -1,0 +1,17 @@
+#dv_results table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+#dv_results th, #dv_results td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+#dv_results tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+#dv_results th {
+    background-color: #333;
+    color: #fff;
+}
